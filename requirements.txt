@@ -1,4 +1,4 @@
 pandas
-mathplotlib
+matplotlib
 seaborn
 streamlit
